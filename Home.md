@@ -6,3 +6,6 @@ This app is a metal-themed clone of bandcamp. BLEGH!camp allows users to view ba
 
 ## [Feature List](https://github.com/zdwatts/bleghcamp/wiki/Feature-List)
 List of features implemented.
+
+## [Database Schema](https://github.com/zdwatts/bleghcamp/wiki/Database-Schema)
+Schema for BLECH!camp's PostgreSQL database.
