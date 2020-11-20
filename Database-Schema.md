@@ -31,7 +31,6 @@ artistId | integer | fk Artists.id
 - ```albumId``` references ```Albums``` table
 - ```artistId``` references ```Artists``` table
 - Sequelize ``belongsTo``` ```Albums``` table
--
 
 ### Albums
 column name | data type | details
