@@ -2,7 +2,7 @@ Welcome to the BLEGH!camp wiki!
 ***
 The intended features for implementation are listed below.
 
-## Account creation, login
+## User Authentication
 - Users can sign up, sign in, and log out
 - Users can try out the site with a demo login
 - Some features will be unavailable to a user unless they are logged in
