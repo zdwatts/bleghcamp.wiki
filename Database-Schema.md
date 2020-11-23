@@ -36,10 +36,7 @@ column name | data type | details
 id | integer | not null, pk
 albumTitle | string | not null
 artistId | integer | fk Artists.id
-songId | integer | fk Songs.id
 
 - ```artistId``` references ```Artists``` table
-- ```songId``` references ```Songs``` table
-- Sequelize ```hasMany``` ```Songs``` table
 - Sequelize ```belongsTo``` ```Artists``` table
 
