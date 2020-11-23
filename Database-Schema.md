@@ -15,10 +15,8 @@ column name | data type | details
 ------------|------------|-------
 id | integer | not null, pk
 artistName | string | not null
-albumId | integer | fk Albums.id
+genre | string |
 
-- ```albumId``` references ```Albums``` table
-- Sequelize ```hasMany``` ```Albums``` table
 
 ### Songs
 column name | data type | details
