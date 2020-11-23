@@ -37,7 +37,7 @@ column name | data type | details
 id | integer | not null, pk
 albumTitle | string | not null
 artistId | integer | fk Artists.id
-releaseYear | date | not null
+releaseYear | integer | not null
 
 - ```artistId``` references ```Artists``` table
 - Sequelize ```belongsTo``` ```Artists``` table
