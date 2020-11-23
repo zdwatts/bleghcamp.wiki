@@ -24,6 +24,7 @@ column name | data type | details
 ------------|------------|-------
 id | integer | not null, pk
 songTitle | string | not null
+length | decimal | not null
 albumId | integer | fk Albums.id
 artistId | integer | fk Artists.id
 
