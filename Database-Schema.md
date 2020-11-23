@@ -16,6 +16,7 @@ column name | data type | details
 id | integer | not null, pk
 artistName | string | not null
 genre | string |
+about | string| not null
 
 
 ### Songs
